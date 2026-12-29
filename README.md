@@ -5,7 +5,7 @@ Ce projet est une application web interactive permettant de visualiser et d'anal
 L'objectif est de suivre l'évolution des **autorisations de construire** et des **mises en chantier** de logements à travers les départements de l'Île-de-France.
 
 ##  Lien de l'application
-L'application est déployée sur Render et consultable ici : 👉 [https://sitadel-idf.onrender.com] 
+L'application est déployée sur Render et consultable ici : 👉 https://sitadel-idf.onrender.com 
 
 ##  Fonctionnalités
 - **Vue d'ensemble (KPIs)** : Visualisation rapide du nombre total d'autorisations, de mises en chantier et du taux de réalisation.
@@ -34,4 +34,22 @@ Pour lancer ce projet sur votre machine :
 
 1. Clonez le dépôt :
    ```bash
-   git clone [https://github.com/habib-07/sitadel-idf.git](https://github.com/habib-07/sitadel-idf.git)
+   git clone https://github.com/habib-07/sitadel-idf.git
+   cd sitadel-idf
+   ```
+
+2. Installez les dépendances :
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. Lancez l'application :
+   ```bash
+   python app.py
+   ```
+
+4. Ouvrez http://localhost:8051 dans votre navigateur.
+
+## Auteur
+Habib Laskin KPENGOU, analyste de données à la DRIEAT Île-de-France
+([LinkedIn](https://www.linkedin.com/in/kpengou-habib-laskin-4b772a201))
